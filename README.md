@@ -1,6 +1,6 @@
 # Suhaib Khan
 
-Founding Engineer at [Louis Polo](http://www.louispolo.in) · Founder of [Weblicate](http://www.weblicate.in) · CS undergrad at Aligarh Muslim University
+Founding Engineer at [Louis Polo](http://www.louispolo.in) · Founder of freelance agency - [Weblicate](http://www.weblicate.in) · CS undergrad at Aligarh Muslim University
 
 Full portfolio, projects, and writing at **[suhaibkhan.in](https://www.suhaibkhan.in)**
 
