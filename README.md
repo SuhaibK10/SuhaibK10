@@ -21,4 +21,4 @@ I build ML systems that survive contact with real data, and the production softw
 ## Stack I'd defend in an interview
 Python · scikit-learn · LightGBM / XGBoost · SHAP · PyTorch · FastAPI · TypeScript / Next.js · PostgreSQL / Supabase · Docker · GitHub Actions
 
-**Reach me:** suhaibkhan830@gmail.com · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [suhaibkhan.in](https://www.suhaibkhan.in)
+**Reach me:** suhaibkhan830@gmail.com · [LinkedIn](https://www.linkedin.com/in/suhaibkhan10/) · [suhaibkhan.in](https://www.suhaibkhan.in)
