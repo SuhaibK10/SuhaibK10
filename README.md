@@ -1,13 +1,16 @@
-# Suhaib Khan
+# Hi, I'm Suhaib
 
-I build ML systems that survive contact with real data, and the production software around them.
+I'm an engineer who likes taking a messy problem, usually one with ugly data, and turning it into something people actually use.
 
-**Now:** first engineering hire at Louis Polo (luggage OEM). Shipped the internal ERP, a sales-analytics platform unifying Amazon, Myntra, Flipkart and Ajio, and the test/CI pipeline.
-**Also:** founder of Weblicate · ML research lead at FAAST (AMU FinTech club) · final-year B.Sc. CS at Aligarh Muslim University · former ML intern, IIT Jammu.
+Right now I'm the first engineering hire at Louis Polo, a luggage manufacturer. The team is small, so I work directly with the CEO and COO and build whatever the business needs next: the internal ERP that sales and operations use every day, a dashboard that puts Amazon, Myntra, Flipkart and Ajio side by side so we can see which channels work and where returns hurt, and the tests and CI that keep it all from breaking.
+
+On the side I run Weblicate, a small studio building web products and AI tools for startups. Before that I led the ML team at AMU's FinTech club (credit risk, fraud detection, a few workshops on trading strategies) and interned at IIT Jammu on NLP and agent workflows.
+
+The part of ML I care about most is the unglamorous one: checking whether a result is real. On my RBI mule-account project, the first model scored 0.99 AUC. That was too good. Two features were quietly leaking the label. I removed them, kept the honest 0.86, and wrote down why.
 
 ## Proof of work
 
-| Project | What it demonstrates |
+| Project | The short version |
 |---|---|
 | [**Mule-Account-Detector**](https://github.com/SuhaibK10/Mule-Account-Detector) | AML model over 7.4M transactions for RBI Innovation Hub. Caught two leaking features that inflated AUC from 0.857 to 0.993, and shipped the honest model with SHAP explanations. |
 | [**BioTrack**](https://github.com/SuhaibK10/BioTrack-Smart-Pathology) | End-to-end pipeline: OCR, 200+ biomarker extraction, XGBoost + SHAP risk scoring, LLM advisory. Deployed. |
