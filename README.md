@@ -1,12 +1,10 @@
-# Hi, I'm Suhaib
+# Suhaib Khan
 
-I'm an engineer who likes taking a messy problem, usually one with ugly data, and turning it into something people actually use.
+I'm the first engineering hire at Louis Polo, a luggage manufacturer, working directly with the CEO and COO. I own the internal ERP that sales and operations run on, a channel analytics platform covering Amazon, Myntra, Flipkart and Ajio, and the testing and CI setup around them.
 
-Right now I'm the first engineering hire at Louis Polo, a luggage manufacturer. The team is small, so I work directly with the CEO and COO and build whatever the business needs next: the internal ERP that sales and operations use every day, a dashboard that puts Amazon, Myntra, Flipkart and Ajio side by side so we can see which channels work and where returns hurt, and the tests and CI that keep it all from breaking.
+I also run Weblicate, a studio that builds web products and AI systems for startups. Earlier I led ML at AMU's FinTech club (credit risk, fraud detection) and worked on NLP and agent workflows at IIT Jammu.
 
-On the side I run Weblicate, a small studio building web products and AI tools for startups. Before that I led the ML team at AMU's FinTech club (credit risk, fraud detection, a few workshops on trading strategies) and interned at IIT Jammu on NLP and agent workflows.
-
-The part of ML I care about most is the unglamorous one: checking whether a result is real. On my RBI mule-account project, the first model scored 0.99 AUC. That was too good. Two features were quietly leaking the label. I removed them, kept the honest 0.86, and wrote down why.
+Most of my ML work comes down to making results trustworthy. On the RBI mule-account problem, my first model hit 0.99 AUC. Two features were leaking the label. I removed them, shipped the 0.86 model, and documented the leakage in the repo.
 
 ## Proof of work
 
