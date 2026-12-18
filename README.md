@@ -2,7 +2,7 @@
 
 I'm the first engineering hire at Louis Polo, a luggage manufacturer, working directly with the CEO and COO. I own the internal ERP that sales and operations run on, a channel analytics platform covering Amazon, Myntra, Flipkart and Ajio, and the testing and CI setup around them.
 
-I also run Weblicate, a studio that builds web products and AI systems for startups. Earlier I led ML at AMU's FinTech club (credit risk, fraud detection) and worked on NLP and agent workflows at IIT Jammu.
+Earlier I led ML at AMU's FinTech club (credit risk, fraud detection) and worked on NLP and agent workflows at IIT Jammu.
 
 Most of my ML work comes down to making results trustworthy. On the RBI mule-account problem, my first model hit 0.99 AUC. Two features were leaking the label. I removed them, shipped the 0.86 model, and documented the leakage in the repo.
 
